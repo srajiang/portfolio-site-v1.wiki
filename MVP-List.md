@@ -7,9 +7,9 @@ This site was built with:
 
 ## Core Features
 ### Airtable CMS
-I wanted to create an easy content management system for my projects. 
+I wanted to create an easy content management system for my project showcase. 
 
-In the past, I have built pages from scratch for each project, a tedious and time consuming process that made maintaining my personal sites a hassle. This time, I opted for a low-friction system that uses an Airtable base as my database + the very easy to use REST-ful Airtable API to fetch project content on page-load. 
+In the past, I have built out separate pages from scratch for each project, a tedious and time consuming process that made maintaining my personal sites a hassle. This time, I opted for a low-friction system that uses an Airtable base as my database + the very easy to use REST-ful Airtable API to fetch project content on page-load. 
 
 So now, making updates or additions to projects and the content of projects is a very straightforward process inside Airtable, requiring no changes to my code. 
 
