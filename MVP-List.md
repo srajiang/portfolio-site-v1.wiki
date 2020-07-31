@@ -2,7 +2,8 @@
 This site was built with: 
 * Airtable API
 * React.js
-* HTML & CSS (Styled-Componets)
+* HTML & CSS (Styled-Components)
+* Traditional print media :art:
 
 
 ## Core Features
