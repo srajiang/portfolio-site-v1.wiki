@@ -1,0 +1,30 @@
+## Technology Stack
+This site was built with: 
+* Airtable API
+* React.js
+* HTML & CSS (Styled-Componets)
+
+
+## Core Features
+### Airtable CMS
+I wanted to create an easy content management system for my projects. 
+
+In the past, I have built pages from scratch for each project, a tedious and time consuming process that made maintaining my personal sites a hassle. This time, I opted for a low-friction system that uses an Airtable base as my database + the very easy to use REST-ful Airtable API to fetch project content on page-load. 
+
+So now, making updates or additions to projects and the content of projects is a very straightforward process inside Airtable, requiring no changes to my code. 
+
+### Responsive Design
+* mobile-first
+* progressive web-app (so has some limited offline capability
+* light and dark mode option for users
+
+### Minimal UI / UX 
+Modern websites have settled into a set of standard design aesthetics. I chose not to veer too far off the beaten track with this professional site. All code for this site is my own, but credit to the general aesthetic/look goes to [Brittany Chiang](https://brittanychiang.com/#projects) from whose site I borrowed some specific features. 
+* Vertical social links 
+* Dark all-page one color theme throughout the site
+* single-page scroll through all relevant sections
+
+Some specific additions / changes I implemented on this site were:  
+* Dark / light UI toggle mode
+* Art mode
+* Copy email to clipboard
