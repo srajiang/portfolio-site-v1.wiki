@@ -15,16 +15,20 @@ So now, making updates or additions to projects and the content of projects is a
 
 ### Responsive Design
 * mobile-first
-* progressive web-app (so has some limited offline capability
-* light and dark mode option for users
+* progressive web-app (so has some limited offline capability)
 
 ### Minimal UI / UX 
-Modern websites have settled into a set of standard design aesthetics. I chose not to veer too far off the beaten track with this professional site. All code for this site is my own, but credit to the general aesthetic/look goes to [Brittany Chiang](https://brittanychiang.com/#projects) from whose site I borrowed some specific features. 
+Modern websites have settled into a set of standard design aesthetics. I chose not to veer too far off the beaten track with this professional site. All code for this site is my own, but credit to the website design goes to [Brittany Chiang](https://brittanychiang.com/#projects) from whose site I borrowed some specific features. 
 * Vertical social links 
 * Dark all-page one color theme throughout the site
-* single-page scroll through all relevant sections
+* single-page scroll through site sections
 
 Some specific additions / changes I implemented on this site were:  
-* Dark / light UI toggle mode
-* Art mode
+* Dark / light UI toggle ability
 * Copy email to clipboard
+
+### Light Mode with Context and LocalStorage
+My site is dark-mode first, with the option for the user to toggle to light mode. 
+
+I implemented this with the help of styled-components' `ThemeProvider`, `createGlobalStyle`, and a custom React Hook `useDarkMode`. 
+
